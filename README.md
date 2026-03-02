@@ -85,3 +85,5 @@ No terminal do CS50:
 make mario
 ./mario
 ```
+<img width="273" height="174" alt="Captura de tela 2026-03-02 174344" src="https://github.com/user-attachments/assets/15db1de8-931b-4883-8cd6-cb1122cf7ea3" />
+
